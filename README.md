@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="./assets/banner.svg" alt="Sajan Kumar — Executive Profile Banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0D12,55:14532D,100:1D4ED8&height=210&section=header&text=Sajan%20Kumar&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=CS%20Undergrad%20(AI%20%26%20ML)%20%7C%20Full-Stack%20Web%20%26%20Computer%20Vision&descAlignY=62&descSize=17" alt="Sajan Kumar — Executive Profile Banner" />
 
 <br />
 
