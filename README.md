@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0D12,55:14532D,100:1D4ED8&height=210&section=header&text=Sajan%20Kumar&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=CS%20Undergrad%20(AI%20%26%20ML)%20%7C%20Full-Stack%20Web%20%26%20Computer%20Vision&descAlignY=62&descSize=17" alt="Sajan Kumar — Executive Profile Banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0D12,55:14532D,100:1D4ED8&height=210&section=header&text=Sajan%20Kumar&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=CS%20Undergrad%20(AI%20/%20ML)%20%7C%20Full-Stack%20Web%20%C2%B7%20Computer%20Vision&descAlignY=62&descSize=17" alt="Sajan Kumar — Executive Profile Banner" />
 
 <br />
 
@@ -47,13 +47,4 @@ First-year **B.Tech CSE (AI & ML)** student at **Bosscoder School of Technology 
 ![HTML5](https://img.shields.io/badge/HTML5-111827?style=flat-square&logo=html5&logoColor=F97316)
 ![CSS3](https://img.shields.io/badge/CSS3-111827?style=flat-square&logo=css3&logoColor=38BDF8)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-111827?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
-![OpenCV](https://img.shields.io/badge/OpenCV-111827?style=flat-square&logo=opencv&logoColor=4ADE80)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-111827?style=flat-square&logo=google&logoColor=4ADE80)
-![Firebase](https://img.shields.io/badge/Firebase-111827?style=flat-square&logo=firebase&logoColor=FACC15)
-![Git](https://img.shields.io/badge/Git-111827?style=flat-square&logo=git&logoColor=F97316)
-![GitHub](https://img.shields.io/badge/GitHub-111827?style=flat-square&logo=github&logoColor=FFFFFF)
-![VS Code](https://img.shields.io/badge/VS_Code-111827?style=flat-square&logo=visualstudiocode&logoColor=3B82F6)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-111827?style=flat-square&logo=intellijidea&logoColor=FFFFFF)
-![OBS Studio](https://img.shields.io/badge/OBS_Studio-111827?style=flat-square&logo=obsstudio&logoColor=FFFFFF)
-
-</div>
+![OpenCV](https://img.shields.io/badge/OpenCV-111827?style=flat-square&logo=opencv&logoColor=
